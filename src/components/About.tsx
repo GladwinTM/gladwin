@@ -1,30 +1,35 @@
-import Link from "next/link";
-import { ThreadEffect } from "./ThreadEffect";
+import { profile } from "@/data/site";
 
 export function About() {
   return (
-    <section data-star-count="2" className="page-section relative overflow-hidden">
-      <ThreadEffect className="absolute left-0 right-0 top-32 opacity-60" />
-      <div className="relative grid gap-12 lg:grid-cols-[1fr_0.72fr] lg:gap-20">
+    <section className="pb-20 pt-14 sm:pb-28 sm:pt-24">
+      <div className="container-x grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
         <div>
-          <p className="eyebrow">A little context</p>
-          <h1 data-depth-text className="page-title depth-text">About me</h1>
-          <div className="mt-10 max-w-xl space-y-7 text-xl leading-[1.35] tracking-[-0.025em] sm:text-2xl">
-            <p>I’m Gladwin, a full-stack developer focused on building modern, scalable web applications and AI-powered solutions.</p>
-            <p>I help businesses and startups turn ideas into reliable digital products—from responsive websites and custom web apps to backend systems and thoughtful AI integrations.</p>
-            <p>I care about clean code, clear thinking, and building things that genuinely solve problems.</p>
+          <p className="label rise">About</p>
+          <h1 className="display rise mt-5 text-[clamp(3rem,8vw,6.5rem)]">
+            Engineer by trade, <em>builder</em> by habit.
+          </h1>
+          <div className="mt-10 max-w-xl space-y-6 text-lg leading-relaxed text-muted">
+            {profile.bio.map((p) => <p key={p} className="reveal">{p}</p>)}
           </div>
-          <Link href="/contact" className="button-primary mt-10">Let&apos;s work together</Link>
+          <div className="mt-10 flex flex-wrap gap-3">
+            <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              View resume <span className="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href={`mailto:${profile.email}`} className="btn btn-ghost">Email me</a>
+          </div>
         </div>
-        <div className="relative min-h-96 overflow-hidden bg-neutral-200 sm:min-h-[36rem]">
-          <div className="absolute inset-6 border border-black/15" />
-          <img
-            src="https://ovpyekpwmbvuxzspjauz.supabase.co/storage/v1/object/sign/my_images/Subject.png?token=eyJraWQiOiI5ZTlmNDJlMC05ZjAxLTRiMjgtOGEyNC02OTcxNGUwODcyZjMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJteV9pbWFnZXMvU3ViamVjdC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4MDc2MTY1LCJleHAiOjE4MTk2MTIxNjV9.bKes4amVuul_iv06ymwnBCsEwimbh3BMTppAGUVFycY"
-            alt="Subject"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-          <div className="absolute right-7 top-7 text-3xl tracking-[-0.1em] text-black/80"> Creating is a part of being human</div>
-        </div>
+
+        {profile.photo && (
+          <figure className="rise relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface lg:mt-10">
+            {/* eslint-disable-next-line @next/next/no-img-element -- remote URL from site.json */}
+            <img src={profile.photo} alt={`Portrait of ${profile.name}`} className="absolute inset-0 h-full w-full object-cover" />
+            <figcaption className="absolute inset-x-0 bottom-0 flex justify-between bg-gradient-to-t from-black/70 to-transparent p-5 pt-16 font-mono text-xs text-white/80">
+              <span>{profile.name}</span>
+              <span>{profile.location}</span>
+            </figcaption>
+          </figure>
+        )}
       </div>
     </section>
   );

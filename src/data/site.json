@@ -1,0 +1,177 @@
+{
+  "profile": {
+    "name": "Gladwin TM",
+    "shortName": "Gladwin",
+    "role": "AI Engineer & Full-Stack Developer",
+    "location": "Coimbatore, India",
+    "relocation": "Open to relocate to Bengaluru",
+    "tagline": "I build production voice AI agents, LLM systems and the web products around them.",
+    "summary": "AI and full-stack engineer shipping production voice AI agents and the backends behind them. Hands-on across LLM tool calling, RAG, prompt engineering, NestJS and FastAPI services, Next.js frontends and PostgreSQL.",
+    "bio": [
+      "I'm Gladwin, an AI and full-stack engineer based in Coimbatore. By day I build CourseRev's AI voice concierge at Nano Nino, a production agent that takes 100+ booking calls a day.",
+      "Outside of that I run Gladwin Studio, where I design and build websites, web apps and AI integrations for small businesses and founders.",
+      "I care about clean code, clear thinking and software that holds up in production, not just in a demo."
+    ],
+    "availability": {
+      "open": true,
+      "label": "Open to full-time roles & freelance projects"
+    },
+    "email": "gladwintm04@gmail.com",
+    "resumeUrl": "https://drive.google.com/file/d/19aSRsoJW0jGAxxEBNTFbo-y9QO5U0cQM/view?usp=sharing",
+    "photo": "https://ovpyekpwmbvuxzspjauz.supabase.co/storage/v1/object/sign/my_images/Subject.png?token=eyJraWQiOiI5ZTlmNDJlMC05ZjAxLTRiMjgtOGEyNC02OTcxNGUwODcyZjMiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJteV9pbWFnZXMvU3ViamVjdC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzg4MDc2MTY1LCJleHAiOjE4MTk2MTIxNjV9.bKes4amVuul_iv06ymwnBCsEwimbh3BMTppAGUVFycY",
+    "stats": [
+      { "value": "100+", "label": "AI voice calls handled per day" },
+      { "value": "~80%", "label": "Booking success rate" },
+      { "value": "20+", "label": "Production features shipped" }
+    ]
+  },
+
+  "socials": [
+    { "label": "Email", "url": "mailto:gladwintm04@gmail.com", "handle": "gladwintm04@gmail.com" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/gladwintm/", "handle": "in/gladwintm" },
+    { "label": "GitHub", "url": "https://github.com/GladwinTM", "handle": "GladwinTM" },
+    { "label": "Instagram", "url": "https://www.instagram.com/gladwinstudio/", "handle": "@gladwinstudio" }
+  ],
+
+  "experience": [
+    {
+      "company": "Nano Nino",
+      "role": "AI Software Developer",
+      "location": "Coimbatore, India",
+      "period": "Feb 2026 — Present",
+      "product": "CourseRev AI Voice Concierge",
+      "url": "https://courserev.ai/voice-concierge",
+      "highlights": [
+        "Build and maintain a production AI voice booking agent (Vapi, Telnyx, LLM tool calling) handling 100+ calls a day at ~80% booking success.",
+        "Shipped 20+ production features in NestJS and TypeScript across booking workflows, REST APIs, integrations and MCP servers.",
+        "Built voice-testing automation that runs batches of test calls for regression testing before every release.",
+        "Built analytics dashboards tracking booking outcomes and cost per call.",
+        "Resolved 100+ production issues using Sentry and Better Stack for root-cause analysis."
+      ]
+    }
+  ],
+
+  "skills": [
+    { "group": "AI & LLM", "items": ["AI agents", "LLM tool calling", "Prompt engineering", "Voice AI (Vapi, Pipecat, Telnyx, WebRTC)", "RAG", "pgvector", "MCP", "LangChain", "LangGraph", "Ollama", "Groq", "Whisper"] },
+    { "group": "Backend & Frontend", "items": ["Node.js", "NestJS", "FastAPI", "Express", "REST APIs", "React", "Next.js", "Tailwind CSS", "three.js"] },
+    { "group": "Languages", "items": ["TypeScript", "JavaScript", "Python", "SQL"] },
+    { "group": "Data & Cloud", "items": ["PostgreSQL", "Supabase", "Redis", "Upstash", "Docker", "Vercel", "GCP", "Sentry", "Better Stack"] },
+    { "group": "Testing", "items": ["Jest", "AVA", "pytest", "Vitest", "Playwright", "Postman"] },
+    { "group": "Machine Learning", "items": ["PyTorch", "scikit-learn", "Transformers", "Embeddings"] }
+  ],
+
+  "education": [
+    {
+      "degree": "Bachelor of Business Administration (Computer Applications)",
+      "school": "Sri Krishna Arts & Science College, Coimbatore",
+      "period": "2022 — 2025"
+    }
+  ],
+
+  "certifications": [
+    "Model Context Protocol — Hugging Face × Anthropic",
+    "Full Stack Development, Generative AI & ML — NxtWave"
+  ],
+
+  "projects": [
+    {
+      "title": "CourseRev Voice Concierge",
+      "kind": "Professional",
+      "category": "AI voice agent · Production",
+      "year": "2026",
+      "description": "An AI voice booking agent taking 100+ real calls a day at ~80% booking success, with LLM tool calling, automated voice QA and call-cost analytics.",
+      "stack": ["NestJS", "TypeScript", "Vapi", "Telnyx", "LangGraph", "RAG"],
+      "liveUrl": "https://courserev.ai/voice-concierge",
+      "repoUrl": "",
+      "color": "#2F5D50",
+      "image": "",
+      "featured": true
+    },
+    {
+      "title": "PearlAI",
+      "kind": "Personal",
+      "category": "Voice-first AI receptionist",
+      "year": "2026",
+      "description": "A voice and chat receptionist that books, reschedules and cancels dental appointments through 9 LLM tools, with guardrails enforced in code and ~1.8s voice-to-voice latency.",
+      "stack": ["Python", "FastAPI", "Pipecat", "WebRTC", "Next.js", "pgvector"],
+      "liveUrl": "https://pearl-ai-three.vercel.app",
+      "repoUrl": "https://github.com/GladwinTM/PearlAI",
+      "color": "#3B4A6B",
+      "image": "",
+      "featured": true
+    },
+    {
+      "title": "RiyaOils",
+      "kind": "Personal",
+      "category": "Full-stack e-commerce",
+      "year": "2025",
+      "description": "A storefront and versioned REST API in one Next.js app, with guest and signed-in checkout, order tracking and role-based access through Supabase Auth.",
+      "stack": ["Next.js 16", "TypeScript", "Supabase", "PostgreSQL"],
+      "liveUrl": "https://riya-oils-sand.vercel.app",
+      "repoUrl": "https://github.com/GladwinTM/RiyaOils",
+      "color": "#8A5A2B",
+      "image": "",
+      "featured": true
+    },
+    {
+      "title": "PlotPlanner",
+      "kind": "Personal",
+      "category": "AI career exploration platform",
+      "year": "2025",
+      "description": "An AI-powered platform that helps people explore their interests, discover career paths and turn their skills into opportunities.",
+      "stack": ["React", "LLM", "AI"],
+      "liveUrl": "https://planyourplot.netlify.app/",
+      "repoUrl": "",
+      "color": "#7A6A2E",
+      "image": "",
+      "featured": false
+    }
+  ],
+
+  "studio": {
+    "name": "Gladwin Studio",
+    "headline": "Websites and AI tools for businesses that want to look sharp and run smarter.",
+    "pitch": "A one-person studio, which means you work directly with the engineer building your product. No hand-offs, no account managers, clear timelines.",
+    "instagram": "https://www.instagram.com/gladwinstudio/",
+    "services": [
+      {
+        "title": "Business websites",
+        "description": "Fast, responsive websites and landing pages that look professional and are easy for you to update.",
+        "deliverables": ["Design & build", "SEO basics", "Hosting setup"]
+      },
+      {
+        "title": "Web apps & e-commerce",
+        "description": "Custom web applications, online stores, dashboards and booking systems built on a modern stack.",
+        "deliverables": ["Next.js / React", "Payments & auth", "Admin panels"]
+      },
+      {
+        "title": "AI integrations",
+        "description": "Chatbots, voice agents, document Q&A and workflow automation wired into the tools you already use.",
+        "deliverables": ["LLM agents", "Voice AI", "RAG search"]
+      },
+      {
+        "title": "Contract engineering",
+        "description": "Short-term or part-time engineering for teams that need an extra full-stack or AI developer for a sprint.",
+        "deliverables": ["Hourly or weekly", "Remote", "Async-friendly"]
+      }
+    ],
+    "process": [
+      { "step": "Brief", "description": "A short call to understand your goals, users and budget. You get a clear scope and quote." },
+      { "step": "Build", "description": "Design and development in small, visible steps with a preview link you can check at any time." },
+      { "step": "Launch", "description": "Deployment, domain and handover, plus support after launch so nothing breaks quietly." }
+    ],
+    "clients": [
+      {
+        "title": "Riya Oils",
+        "client": "Riya Oils",
+        "category": "E-commerce website",
+        "year": "2025",
+        "description": "A production e-commerce store for an oils brand, covering products, checkout, order tracking and customer accounts.",
+        "stack": ["Next.js", "Supabase"],
+        "liveUrl": "https://riya-oils-sand.vercel.app",
+        "color": "#8A5A2B",
+        "image": ""
+      }
+    ]
+  }
+}
