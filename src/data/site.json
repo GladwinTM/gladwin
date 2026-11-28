@@ -26,6 +26,39 @@
     ]
   },
 
+  "contact": {
+    "phone": "+91 96775 31677",
+    "whatsapp": "919677531677",
+    "replyTime": "Usually replies within a few hours",
+    "greeting": "Hi there 👋 What can I help you with? Pick a topic below or write your own message.",
+    "presets": [
+      {
+        "label": "Enquire about rates",
+        "message": "Hi Gladwin, I'd like to know your rates.\n\nWhat I need: \nTimeline: \nBudget range: "
+      },
+      {
+        "label": "AI integration",
+        "message": "Hi Gladwin, I'm interested in adding AI to my business (chatbot, voice agent or automation).\n\nOur business: \nWhat we'd like AI to handle: \nTools we use today: "
+      },
+      {
+        "label": "Build a website for our business",
+        "message": "Hi Gladwin, we'd like a website for our business.\n\nBusiness name: \nWhat we do: \nPages / features needed: \nDeadline: "
+      },
+      {
+        "label": "Web app or online store",
+        "message": "Hi Gladwin, I'm planning a web app / online store.\n\nThe idea: \nKey features: \nTimeline: "
+      },
+      {
+        "label": "Hiring for a role",
+        "message": "Hi Gladwin, I'm hiring and would like to talk about a role.\n\nCompany: \nRole: \nLocation / remote: "
+      },
+      {
+        "label": "Something else",
+        "message": "Hi Gladwin, "
+      }
+    ]
+  },
+
   "socials": [
     { "label": "Email", "url": "mailto:gladwintm04@gmail.com", "handle": "gladwintm04@gmail.com" },
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/gladwintm/", "handle": "in/gladwintm" },

@@ -1,5 +1,6 @@
 import { studio, studioMailto } from "@/data/site";
 import { ProjectCard } from "./ProjectCard";
+import { WhatsAppButton, WhatsAppIcon } from "./WhatsApp";
 import { ArrowLink, SectionHeader } from "./ui";
 
 /**
@@ -72,8 +73,11 @@ export function StudioSection({ asPage = false }: { asPage?: boolean }) {
             <p className="display mt-4 max-w-xl text-[clamp(2.25rem,5vw,4rem)]">Have a project in mind? Let&apos;s scope it.</p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <a href={studioMailto} className="btn bg-accent-ink text-accent hover:opacity-90">
-              Start a project <span className="arrow" aria-hidden="true">↗</span>
+            <WhatsAppButton preset="Enquire about rates" className="btn bg-accent-ink text-accent hover:opacity-90">
+              <WhatsAppIcon className="h-[1.1rem] w-[1.1rem]" /> Get a quote on WhatsApp
+            </WhatsAppButton>
+            <a href={studioMailto} className="btn border border-current hover:opacity-80">
+              Email the brief <span className="arrow" aria-hidden="true">↗</span>
             </a>
             <a href={studio.instagram} target="_blank" rel="noopener noreferrer" className="btn border border-current hover:opacity-80">
               Instagram
