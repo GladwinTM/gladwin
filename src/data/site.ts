@@ -49,6 +49,14 @@ export type Site = {
     photo: string;
     stats: { value: string; label: string }[];
   };
+  seo: {
+    /** Public site URL, e.g. "https://gladwinstudio.com". Leave "" to use Vercel's production domain. */
+    url: string;
+    region: string;
+    /** ISO country code. */
+    country: string;
+    keywords: string[];
+  };
   contact: {
     /** Display format, e.g. "+91 96775 31677". */
     phone: string;
@@ -86,7 +94,7 @@ export type Site = {
 // `satisfies` makes the build fail if site.json drifts from the shape above.
 export const site = data satisfies Site as Site;
 
-export const { profile, contact, experience, skills, education, certifications, projects, studio } = site;
+export const { profile, seo, contact, experience, skills, education, certifications, projects, studio } = site;
 
 // ── Contact links ─────────────────────────────────────
 // Every link arrives pre-filled, so the visitor only has to fill the blanks and hit send.

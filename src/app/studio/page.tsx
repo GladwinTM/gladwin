@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { PageIntro } from "@/components/ui";
 import { StudioSection } from "@/components/Studio";
 import { studio, studioMailto } from "@/data/site";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: studio.name,
-  description: studio.headline,
-};
+export const metadata: Metadata = pageMeta({
+  title: "Websites & AI integration in Coimbatore",
+  path: "/studio",
+  description:
+    "Business websites, web apps, online stores and AI integrations (chatbots, voice agents, automation) by Gladwin Studio, Coimbatore. For clients across India and worldwide.",
+});
 
 export default function StudioPage() {
   return (

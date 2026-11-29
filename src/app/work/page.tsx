@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import { PageIntro } from "@/components/ui";
 import { ExperienceSection, ProjectsSection, SkillsSection } from "@/components/Portfolio";
 import { profile } from "@/data/site";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Work",
-  description: `Projects, experience and skills of ${profile.name}, ${profile.role}.`,
-};
+  path: "/work",
+  description: `Projects, experience and skills of ${profile.name}, ${profile.role}: production voice AI agents, AI receptionists and e-commerce builds.`,
+});
 
 export default function WorkPage() {
   return (
